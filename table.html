@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table of Elements</title>
+    <style>table, th, td {
+        text-align: center;
+        border: 1px solid black; 
+        border-collapse: collapse; 
+        padding: 5px
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Table of Elements</h2>
+    
+    
+    <table>
+        <tr>
+            <th>Record no.</th>
+            <th colspan="2">Full Name</th>
+            <th>Address</th>
+            <th colspan="2">Actions</th>
+        </tr>
+        <tr>
+            <td rowspan="2">1</td>
+            <td>Full</td>
+            <td>Name</td>
+            <td>Binalonan</td>
+            <td><a href="#">View Details</a></td>
+            <td><a href="#">Delete Records</a></td>
+        </tr>
+
+        <tr>
+            <td>Full</td>
+            <td>Name</td>
+            <td>Urdaneta</td>
+            <td><a href="#">View Details</a></td>
+            <td><a href="#">Delete Records</a></td>
+        </tr>
+
+        <tr>
+            <td colspan="4" class="total-record" style="text-align: right;">Total Record:</td>
+            <td colspan="2" class="2" style="text-align: left;">2</td>
+        </tr>
+
+    </table>
+</body>
+</html>

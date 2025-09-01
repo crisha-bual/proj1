@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+
+<form action="table.html" method="get">
+    <body>
+        <h1>Registration Form</h1>
+        <div>
+            <label for="name"> Full Name: </label>
+            <input type="text" name="name" id="name">
+        </div>
+
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email">
+        </div>
+        
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password">
+        </div>
+
+        <div>
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" value="male" checked> Male
+            <input type="radio" name="gender" value="female"> Female
+        </div>
+
+        <div>
+            <label for="campus">Campus</label>
+            
+            <select id="campus">
+                <option value="urdaneta" selected>Urdaneta City</option>
+                <option value="alaminos">Alaminos City</option>
+            </select> 
+        </div>
+
+        <div>
+            <label for="bday">Date of Birth:</label>
+            <input type="date" name="bday" id="bday">
+        </div>
+
+        <div>
+            <label for="comments">Comments: </label>
+            <textarea id="comments" name="comments" disabled>Action is the...</textarea>
+        </div>
+
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+    </body>
+</form>
+
+</html>

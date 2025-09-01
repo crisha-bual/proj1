@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            align-items: center;
+            padding: 3px;
+        }
+
+        table, td, th{
+            text-align: center;
+            border: 1px solid black; 
+            border-collapse: collapse;
+            padding:5px;
+        }
+    </style>
+
+
+</head>
+<body>
+    <fieldset>
+        <legend>Registration Form</legend>
+
+        <div>
+            <label for="name">Full Name: </label>
+            <input type="text" name="name" id="name" placeholder="Juan Dela Cruz" required>
+        </div>
+
+        <div>
+            <label for="email">Email: </label>
+            <input type="email" name="email" id="email" placeholder="user@gmail.com" required>
+        </div>
+
+        <div>
+            <label for="password">Password: </label>
+            <input type="password" name="password" id="password" placeholder="ABCdef$123" required>
+        </div>
+
+        <div>
+            <label for="gender">Gender: </label>
+            <input type="radio" name="gender" value="Male" checked>
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="Female">
+            <label for="female">Female</label>
+        </div>
+
+        <div>
+            <label for="campus">Campus: </label>
+            <select id="campus">
+                <option value="Urdaneta" selected>Urdaneta</option>
+                <option value="Alaminos">Alaminos</option>
+                <option value="Lingayen">Lingayen</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="dob">Date of Birth: </label>
+            <input type="date" name="dob" id="dob">
+        </div>
+
+        <div>
+            <label for="comments">Comments: </label>
+            <textarea name="comments" id="comments" disabled>Action is an attribute in the form that specify where the data will be send.</textarea>
+        </div>
+
+        <div>
+            <input type="submit" id="submit">
+        </div>
+        
+    </fieldset>
+<br>
+<br>
+    <fieldset>
+        <legend>Table Elements</legend>
+        <table>
+            <tr>
+            <th>Record No.</th>
+            <th colspan="2">Full Name</th>
+            <th>Address</th>
+            <th>Actions</th>
+            </tr>
+
+            <tr>
+                <td rowspan="2">1</td>
+                <td>Rhenel</td>
+                <td>Bernisca</td>
+                <td>Binalonan</td>
+                <td><a href="#">View Details</a></td>
+                <td><a href="#">Delete Records</a></td>
+            </tr>
+            
+            <tr>
+                <td>Juan</td>
+                <td>Dela Cruz</td>
+                <td>Urdaneta</td>
+                <td><a href="#">View Details</a></td>
+                <td><a href="#">Delete Records</a></td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Jennie</td>
+                <td>Kim</td>
+                <td>Korea</td>
+                <td><a href="#">View Details</a></td>
+                <td><a href="#">Delete Records</a></td>
+            </tr>
+            <tr>
+                <td colspan="4" style="text-align: right;">Total Records: </td>
+                <td colspan="2" style="text-align: left;">3</td>
+            </tr>
+
+        </table>
+    </fieldset>
+</body>
+</html>
